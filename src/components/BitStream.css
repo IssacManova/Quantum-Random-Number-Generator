@@ -1,0 +1,10 @@
+.bitstream-card { background: var(--surface); border: 1px solid var(--border); border-radius: 16px; padding: 20px; position: relative; z-index: 1; overflow: hidden; }
+.panel-title { display: flex; align-items: center; justify-content: space-between; margin-bottom: 0; }
+.panel-title-text { font-family: var(--font-mono); font-size: 9px; letter-spacing: 0.2em; color: var(--text-dimmer); text-transform: uppercase; }
+.bitstream-empty { display: flex; flex-direction: column; gap: 6px; padding: 12px 0; }
+.empty-stream { font-family: var(--font-mono); font-size: 11px; color: var(--text-dimmer); opacity: 0.2; letter-spacing: 2px; }
+.empty-stream-label { font-family: var(--font-mono); font-size: 10px; color: var(--text-dimmer); opacity: 0.4; }
+.bitstream-grid { display: flex; flex-wrap: wrap; gap: 3px; margin-top: 10px; font-family: var(--font-mono); }
+.bit { width: 18px; height: 18px; display: flex; align-items: center; justify-content: center; font-size: 11px; font-weight: 700; border-radius: 3px; }
+.bit-0 { color: var(--accent2); background: rgba(123,47,255,0.12); border: 1px solid rgba(123,47,255,0.2); }
+.bit-1 { color: var(--accent); background: rgba(0,212,255,0.08); border: 1px solid rgba(0,212,255,0.15); }

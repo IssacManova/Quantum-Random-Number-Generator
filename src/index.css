@@ -1,0 +1,15 @@
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+:root {
+  --bg: #04060f; --bg2: #080d1a; --surface: #0d1525; --surface2: #131d30;
+  --border: rgba(100, 180, 255, 0.12); --border-bright: rgba(100, 180, 255, 0.3);
+  --accent: #00d4ff; --accent2: #7b2fff; --accent3: #ff2d78;
+  --text: #e8f4ff; --text-dim: #6a8aaa; --text-dimmer: #3a5070;
+  --font-display: 'Syne', sans-serif; --font-mono: 'Space Mono', monospace;
+}
+html { scroll-behavior: smooth; }
+body { background: var(--bg); color: var(--text); font-family: var(--font-display); min-height: 100vh; overflow-x: hidden; }
+::-webkit-scrollbar { width: 4px; }
+::-webkit-scrollbar-track { background: var(--bg); }
+::-webkit-scrollbar-thumb { background: var(--accent2); border-radius: 4px; }
+::selection { background: rgba(0, 212, 255, 0.2); color: var(--accent); }
+button { font-family: var(--font-display); cursor: pointer; border: none; outline: none; }

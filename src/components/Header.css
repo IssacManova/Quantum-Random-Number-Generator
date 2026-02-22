@@ -1,0 +1,19 @@
+.header { position: relative; z-index: 10; padding: 28px 40px 24px; border-bottom: 1px solid var(--border); margin-bottom: 28px; backdrop-filter: blur(8px); }
+.header-inner { max-width: 1300px; margin: 0 auto; display: flex; align-items: center; justify-content: space-between; gap: 20px; flex-wrap: wrap; }
+.logo { display: flex; align-items: center; gap: 16px; }
+.logo-atom { position: relative; width: 44px; height: 44px; flex-shrink: 0; }
+.nucleus { position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 10px; height: 10px; border-radius: 50%; background: var(--accent); box-shadow: 0 0 16px var(--accent); animation: nucleus-pulse 2s infinite; }
+@keyframes nucleus-pulse { 0%, 100% { transform: translate(-50%, -50%) scale(1); } 50% { transform: translate(-50%, -50%) scale(1.3); } }
+.orbit { position: absolute; top: 50%; left: 50%; border-radius: 50%; border: 1px solid; animation: ospin linear infinite; }
+.orbit-1 { width: 36px; height: 20px; margin: -10px 0 0 -18px; border-color: rgba(0, 212, 255, 0.5); animation-duration: 2s; }
+.orbit-2 { width: 20px; height: 36px; margin: -18px 0 0 -10px; border-color: rgba(123, 47, 255, 0.5); animation-duration: 3s; animation-direction: reverse; }
+@keyframes ospin { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+.logo-text { display: flex; flex-direction: column; gap: 2px; }
+.logo-main { font-size: 26px; font-weight: 800; letter-spacing: -0.02em; background: linear-gradient(90deg, var(--accent), var(--accent2)); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; }
+.logo-sub { font-family: var(--font-mono); font-size: 10px; color: var(--text-dim); letter-spacing: 0.05em; text-transform: uppercase; }
+.header-badges { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+.badge { font-family: var(--font-mono); font-size: 10px; padding: 4px 10px; border-radius: 100px; letter-spacing: 0.06em; text-transform: uppercase; border: 1px solid; }
+.badge-qiskit { color: #a78bfa; border-color: rgba(167,139,250,0.3); background: rgba(167,139,250,0.05); }
+.badge-aer { color: var(--accent); border-color: rgba(0,212,255,0.3); background: rgba(0,212,255,0.05); }
+.badge-live { color: #22ff88; border-color: rgba(34,255,136,0.3); background: rgba(34,255,136,0.05); animation: blink 2s infinite; }
+@keyframes blink { 0%, 100% { opacity: 1; } 50% { opacity: 0.5; } }

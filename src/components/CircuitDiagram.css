@@ -1,0 +1,6 @@
+.circuit-card { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 16px 20px; position: relative; z-index: 1; }
+.circuit-svg { width: 100%; height: auto; }
+.circuit-qubit-label { font-family: var(--font-mono); font-size: 9px; fill: #4a6a8a; }
+.circuit-gate-label { font-family: var(--font-mono); font-size: 12px; font-weight: 700; }
+.circuit-state-label { font-family: var(--font-mono); font-size: 7px; fill: rgba(123,47,255,0.6); }
+.wire-active { filter: drop-shadow(0 0 3px rgba(0,212,255,0.5)); }

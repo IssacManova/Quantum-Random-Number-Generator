@@ -1,0 +1,18 @@
+.app { min-height: 100vh; position: relative; }
+.main { max-width: 1300px; margin: 0 auto; padding: 0 24px 80px; }
+.grid-layout { display: grid; grid-template-columns: 360px 1fr; gap: 20px; align-items: start; }
+.col-left, .col-right { display: flex; flex-direction: column; gap: 16px; }
+.phase-card { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 16px 20px; }
+.phase-label { font-family: var(--font-mono); font-size: 12px; color: var(--accent); margin-bottom: 12px; min-height: 18px; }
+.phase-steps { display: flex; gap: 0; position: relative; }
+.phase-steps::before { content: ''; position: absolute; top: 6px; left: 6px; right: 6px; height: 1px; background: var(--border); }
+.phase-step { flex: 1; display: flex; flex-direction: column; align-items: center; gap: 6px; position: relative; z-index: 1; }
+.phase-dot { width: 12px; height: 12px; border-radius: 50 var(--surface2); border: 1px solid var(--border); transition: all 0.3s ease; }
+.phase-step.active .phase-dot { background: var(--accent); border-color: var(--accent); box-shadow: 0 0 12px var(--accent); animation: pulse-dot 1s infinite; }
+.phase-step.done .phase-dot { background: var(--accent2); border-color: var(--accent2); }
+.phase-step span { font-family: var(--font-mono); font-size: 9px; color: var(--text-dim); text-transform: uppercase; letter-spacing: 0.05em; }
+.phase-step.active span { color: var(--accent); }
+.phase-step.done span { color: var(--accent2); }
+@keyframes pulse-dot { 0%, 100% { box-shadow: 0 0 8px var(--accent); } 50% { box-shadow: 0 0 20px var(--accent); } }
+@media (max-width: 900px) { .grid-layout { grid-template-columns: 1fr; } }
+@media (max-width: 600px) { .main { padding: 0 12px 60px; } }

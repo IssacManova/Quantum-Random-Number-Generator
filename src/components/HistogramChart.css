@@ -1,0 +1,23 @@
+.histogram-card { background: var(--surface); border: 1px solid var(--border); border-radius: 16px; padding: 20px; position: relative; z-index: 1; }
+.histogram-wrap { display: flex; gap: 8px; height: 180px; margin-bottom: 12px; }
+.y-axis { display: flex; flex-direction: column; justify-content: space-between; width: 36px; flex-shrink: 0; }
+.y-tick { display: flex; align-items: center; gap: 6px; }
+.y-tick span { font-family: var(--font-mono); font-size: 8px; color: var(--text-dimmer); text-align: right; width: 24px; }
+.y-line { flex: 1; height: 1px; background: var(--border); }
+.bars-area { flex: 1; display: flex; align-items: flex-end; position: relative; border-left: 1px solid var(--border); border-bottom: 1px solid var(--border); }
+.bars { width: 100%; height: 100%; display: flex; align-items: flex-end; justify-content: center; gap: 40px; padding: 0 20px; }
+.histogram-empty { display: flex; align-items: flex-end; justify-content: center; gap: 40px; width: 100%; height: 100%; padding: 0 20px; }
+.empty-bar-placeholder { width: 60px; height: 30%; background: var(--surface2); border-radius: 4px 4px 0 0; opacity: 0.3; }
+.bar-col { display: flex; flex-direction: column; align-items: center; height: 100%; justify-content: flex-end; gap: 4px; width: 70px; }
+.bar-count { font-family: var(--font-mono); font-size: 11px; font-weight: 700; }
+.bar-track { width: 60px; flex: 1; display: flex; align-items: flex-end; position: relative; }
+.bar-fill { width: 100%; border-radius: 4px 4px 0 0; transform-origin: bottom; }
+.bar-accent2 { background: linear-gradient(to top, var(--accent2), rgba(123,47,255,0.6)); box-shadow: 0 0 20px rgba(123,47,255,0.3); }
+.bar-accent { background: linear-gradient(to top, var(--accent), rgba(0,212,255,0.6)); box-shadow: 0 0 20px rgba(0,212,255,0.3); }
+.bar-target-line { position: absolute; left: -4px; right: -4px; height: 1px; border-top: 1px dashed rgba(255,45,120,0.4); }
+.bar-label { font-family: var(--font-mono); font-size: 11px; color: var(--text-dim); }
+.bar-pct { font-family: var(--font-mono); font-size: 9px; color: var(--text-dimmer); }
+.histogram-legend { display: flex; gap: 16px; flex-wrap: wrap; }
+.legend-item { display: flex; align-items: center; gap: 6px; font-family: var(--font-mono); font-size: 10px; color: var(--text-dim); }
+.legend-dot { width: 8px; height: 8px; border-radius: 50%; }
+.legend-line { width: 18px; height: 1px; border-top: 1px dashed rgba(255,45,120,0.6); }
