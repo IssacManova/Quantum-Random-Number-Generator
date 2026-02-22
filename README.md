@@ -24,6 +24,7 @@
 This project demonstrates a **Quantum Random Number Generator (QRNG)** using IBM's Qiskit framework, paired with a production-grade interactive React UI. Unlike classical pseudo-random number generators (PRNGs), this system exploits **quantum superposition** and **wavefunction collapse** to generate genuinely non-deterministic bits.
 
 The interactive frontend simulates the quantum circuit in real-time, visualizing each step of the process — from qubit initialization, through Hadamard gate application and superposition, to measurement collapse and statistical output.
+Visit - https://qrngen.netlify.app/
 
 ---
 
