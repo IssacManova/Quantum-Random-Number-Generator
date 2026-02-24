@@ -18,7 +18,7 @@ export default function Header() {
             <div className="orbit orbit-2" />
           </div>
           <div className="logo-text">
-            <span className="logo-main">QRNG</span>
+            <span className="logo-main">ISSAC'S QRNG</span>
             <span className="logo-sub">Quantum Random Number Generator</span>
           </div>
         </div>
